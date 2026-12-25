@@ -52,8 +52,6 @@ Office：
 
 **网盘下载地址:**  [城通网盘 密码9561](https://url38.ctfile.com/d/15334738-33069050-4ebf20?p=9561) 
 
-**网盘下载地址:**  [123云盘](https://www.123pan.com/s/BYLA-CZwHv)
-
 ** 源码下载地址:** [Github](https://github.com/xkonglong/gw/)
 
 ## 捐赠支持

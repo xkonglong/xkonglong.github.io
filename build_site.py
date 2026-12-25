@@ -654,7 +654,7 @@ def index_page():
         ("vba.html", "EXTEND", "VBA 脚本", "脚本怎么用、怎么写，以及常见报错的解决方式。"),
         ("faq.html", "FAQ", "常见问题", "安装 1001、证书不受信任、插件不显示、WPS 兼容……"),
         ("update.html", "LOG", "更新日志", "从首次发布到 v3.8.1.0 的完整版本记录。"),
-        ("index.html#download", "DOWNLOAD", "下载安装", "蓝奏云、城通网盘、123 云盘与 GitHub 源码。"),
+        ("index.html#download", "DOWNLOAD", "下载安装", "蓝奏云、城通网盘与 GitHub 源码。"),
     ]
     docs_html = "\n".join("""
       <a class="doc-card" href="%s">
@@ -666,7 +666,6 @@ def index_page():
 
     downloads = [
         ("cloud", "蓝奏云", "推荐 · 免登录直接下载", "https://xkonglong.lanzoux.com/b00dbbvcj"),
-        ("cloud", "123 云盘", "备用下载通道", "https://www.123pan.com/s/BYLA-CZwHv"),
         ("cloud", "城通网盘", "提取密码 9561", "https://url38.ctfile.com/d/15334738-33069050-4ebf20?p=9561"),
         ("github", "GitHub 源码", "开源仓库 · 可自行编译", "https://github.com/xkonglong/gw"),
     ]
