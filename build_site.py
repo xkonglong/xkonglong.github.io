@@ -14,8 +14,8 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = ROOT if os.path.isdir(os.path.join(ROOT, ".git")) else os.path.join(ROOT, "preview")
 SITE = "https://gw.xkonglong.com"
 
-VERSION = "v3.8.0.0"
-VERSION_DATE = "2026年4月13日"
+VERSION = "v3.8.1.0"
+VERSION_DATE = "2026年12月25日"
 
 # --------------------------------------------------------------------------
 # 图标
@@ -613,7 +613,7 @@ def changelog_page():
 """ % (VERSION, VERSION_DATE, pre_html, "\n".join(cards))
 
     return page("更新日志 · 小恐龙公文排版助手",
-                "小恐龙公文排版助手历史版本更新记录，最新版本 v3.8.0.0（2026年4月13日）。",
+                "小恐龙公文排版助手历史版本更新记录，最新版本 %s（%s）。" % (VERSION, VERSION_DATE),
                 body, current="update.html", url=SITE + "/update.html")
 
 
@@ -653,7 +653,7 @@ def index_page():
         ("feature.html", "FEATURES", "功能介绍", "六大功能区逐项说明，含实机截图与动图演示。"),
         ("vba.html", "EXTEND", "VBA 脚本", "脚本怎么用、怎么写，以及常见报错的解决方式。"),
         ("faq.html", "FAQ", "常见问题", "安装 1001、证书不受信任、插件不显示、WPS 兼容……"),
-        ("update.html", "LOG", "更新日志", "从首次发布到 v3.8.0.0 的完整版本记录。"),
+        ("update.html", "LOG", "更新日志", "从首次发布到 v3.8.1.0 的完整版本记录。"),
         ("index.html#download", "DOWNLOAD", "下载安装", "蓝奏云、城通网盘、123 云盘与 GitHub 源码。"),
     ]
     docs_html = "\n".join("""
